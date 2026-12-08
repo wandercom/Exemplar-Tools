@@ -63,7 +63,7 @@ const stages = [
     label: "TIGHTEN",
     color: "governance",
     projects: [
-      { name: "Pact", desc: "Tightened contracts pushed back from production. Bug classes become non-recurring." },
+      { name: "Pact", desc: "Production evidence informs reviewed contracts and regression tests." },
     ],
   },
 ];
@@ -87,7 +87,7 @@ export default function Pipeline() {
         </A>
         <A className="text-center mb-16" delay={0.1}>
           <p className="text-muted max-w-xl mx-auto">
-            Not a waterfall. Not a cycle. A closed loop where every production incident tightens the contract that caused it.
+            A closed loop: production evidence can reveal which contracts and tests need work.
           </p>
         </A>
 

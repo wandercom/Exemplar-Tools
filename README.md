@@ -23,7 +23,11 @@ Exemplar is the umbrella site for a 23-tool open-source engineering stack that f
 SPECIFY → BUILD → DEPLOY → OBSERVE → TIGHTEN → (back to SPECIFY)
 ```
 
-Production incidents don't just get fixed — they generate tightened contracts that make the bug class non-recurring.
+Production evidence can reveal where a reviewed contract or regression test needs to change.
+
+## Roadmap: Contract-guided evolution
+
+The [evolution roadmap](https://exemplar.tools/#evolution) applies the AlphaEvolve search pattern to whole software systems. Telemetry identifies questions, not a score to maximize. Constrain helps owners define intent; Chiron explores bounded alternatives against a baseline; reviewed Pact contracts and independent holdout tests disqualify invalid candidates; Kindex remembers decisions and production evidence. A reviewed change can advance through a bounded rollout with a rollback path. Evaluators change separately under owner review, never to rescue a failing candidate. This is a proposed integration strategy, not a shipped end-to-end autonomous release system.
 
 ## Development
 

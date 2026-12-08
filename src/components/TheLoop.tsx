@@ -19,8 +19,8 @@ const loopSteps = [
   { label: "Error in production", icon: AlertTriangle, color: "text-danger" },
   { label: "Sentinel attributes via PACT key", icon: Target, color: "text-governance" },
   { label: "Arbiter adjusts trust score", icon: Gauge, color: "text-governance" },
-  { label: "Fixer agent spawns, patches code", icon: Cpu, color: "text-governance" },
-  { label: "Contract tightened — bug class eliminated", icon: CheckCircle2, color: "text-governance" },
+  { label: "A candidate fix is proposed", icon: Cpu, color: "text-governance" },
+  { label: "Reviewed contract and regression check", icon: CheckCircle2, color: "text-governance" },
 ];
 
 export default function TheLoop() {
@@ -35,12 +35,12 @@ export default function TheLoop() {
         </A>
         <A className="text-center mb-6" delay={0.05}>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">
-            Every bug tightens the system
+            A fix should outlive the incident
           </h2>
         </A>
         <A className="text-center mb-16" delay={0.1}>
           <p className="text-muted max-w-lg mx-auto">
-            Production errors don't just get fixed. They generate contracts that make the entire class of bug non-recurring.
+            A production failure can reveal an assumption the tests missed. Fix the incident, then turn the behavior that should have held into a reviewed regression check.
           </p>
         </A>
 

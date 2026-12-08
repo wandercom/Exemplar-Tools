@@ -6,7 +6,7 @@ Core tooling is maintained by Wander (https://github.com/wandercom/exemplar-stac
 
 ## What is Exemplar?
 
-Exemplar is an open-source engineering governance stack created by Jeremy McEntire. It consists of 23 proper tools that form a closed loop: from constraint specification, through code generation and deployment, to production monitoring and contract tightening. When a bug occurs in production, the system traces it back to the contract that caused it and tightens that contract so the entire class of bug becomes non-recurring.
+Exemplar is an open-source engineering governance stack created by Jeremy McEntire. It consists of 23 proper tools that form a closed loop: from constraint specification, through code generation and deployment, to production monitoring and contract tightening. Production evidence can reveal where a reviewed contract or regression test needs to change.
 
 ## Key Numbers
 
@@ -54,11 +54,15 @@ Exemplar is an open-source engineering governance stack created by Jeremy McEnti
 2. **Build** — Pact generates contracts, tests, and implementations; Stack Smoke verifies integration
 3. **Deploy** — Baton orchestrates deployment; Aegis budgets blocking calls; Scram provides last-resort rollback
 4. **Observe** — Sentinel, Arbiter, Vigil, Witness, and Kindex monitor production and coordinate judgment
-5. **Tighten** — Production incidents feed back to tighten contracts, eliminating bug classes
+5. **Tighten** — Production evidence informs reviewed contracts and regression tests
 
 Cross-cutting layers:
 - **Trust Layer**: Signet provides cryptographic policy enforcement across every stage
 - **Intelligence Layer**: Kindex provides persistent knowledge context to every stage
+
+## Roadmap: Contract-guided evolution
+
+The [evolution roadmap](https://exemplar.tools/#evolution) applies the AlphaEvolve search pattern to whole software systems. Telemetry identifies questions, not a score to maximize. Constrain helps owners define intent; Chiron explores bounded alternatives against a baseline; reviewed Pact contracts and independent holdout tests disqualify invalid candidates; Kindex remembers decisions and production evidence. A reviewed change can advance through a bounded rollout with a rollback path. Evaluators change separately under owner review, never to rescue a failing candidate. This is a proposed integration strategy, not a shipped end-to-end autonomous release system.
 
 ## Research Foundation
 
