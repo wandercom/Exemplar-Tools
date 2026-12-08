@@ -126,7 +126,7 @@ export default function Pipeline() {
                         </span>
                         <span className="font-mono text-[10px] text-dim">{String(i + 1).padStart(2, "0")}</span>
                       </div>
-                      <div className="flex items-center gap-1.5 text-xs text-muted">
+                      <div className="flex flex-wrap items-center gap-1.5 text-xs text-muted">
                         {stage.projects.map((p) => (
                           <span key={p.name} className="bg-surface px-2 py-0.5 rounded font-mono text-[11px]">
                             {p.name}
