@@ -1,0 +1,83 @@
+{
+  "": {
+    "kind": "inferred",
+    "method": "Derived from design evidence and Vocabulary defaults"
+  },
+  "/style/color/primary": {
+    "kind": "chosen",
+    "method": "Visual choice choice-3d782da4f48d4317"
+  },
+  "/style/color/brand": {
+    "kind": "chosen",
+    "method": "Visual choice choice-3d782da4f48d4317"
+  },
+  "/style/color/attention": {
+    "kind": "chosen",
+    "method": "Visual choice choice-3d782da4f48d4317"
+  },
+  "/style/color/wash": {
+    "kind": "chosen",
+    "method": "Visual choice choice-3d782da4f48d4317"
+  },
+  "/style/color/attention-wash": {
+    "kind": "chosen",
+    "method": "Visual choice choice-3d782da4f48d4317"
+  },
+  "/style/color/texture": {
+    "kind": "chosen",
+    "method": "Visual choice choice-3d782da4f48d4317"
+  },
+  "/style/color/ink": {
+    "kind": "chosen",
+    "method": "Visual choice choice-3d782da4f48d4317"
+  },
+  "/style/color/paper": {
+    "kind": "chosen",
+    "method": "Visual choice choice-3d782da4f48d4317"
+  },
+  "/style/source0": {
+    "kind": "source",
+    "artifact": "artifact-6d46dcd29abdd2d22caafa0d3625b351ac942bf49d2e5f1e92807865227a86fd",
+    "location": "original"
+  },
+  "/style/palette/p0": {
+    "kind": "source",
+    "artifact": "artifact-6d46dcd29abdd2d22caafa0d3625b351ac942bf49d2e5f1e92807865227a86fd",
+    "location": "/exemplar/paper"
+  },
+  "/style/palette/p1": {
+    "kind": "source",
+    "artifact": "artifact-6d46dcd29abdd2d22caafa0d3625b351ac942bf49d2e5f1e92807865227a86fd",
+    "location": "/exemplar/ink"
+  },
+  "/style/palette/p2": {
+    "kind": "source",
+    "artifact": "artifact-6d46dcd29abdd2d22caafa0d3625b351ac942bf49d2e5f1e92807865227a86fd",
+    "location": "/exemplar/accent"
+  },
+  "/style/palette/p3": {
+    "kind": "source",
+    "artifact": "artifact-6d46dcd29abdd2d22caafa0d3625b351ac942bf49d2e5f1e92807865227a86fd",
+    "location": "/exemplar/soft"
+  },
+  "/style/palette/p4": {
+    "kind": "source",
+    "artifact": "artifact-6d46dcd29abdd2d22caafa0d3625b351ac942bf49d2e5f1e92807865227a86fd",
+    "location": "/exemplar/muted"
+  },
+  "/style/palette/p5": {
+    "kind": "source",
+    "artifact": "artifact-6d46dcd29abdd2d22caafa0d3625b351ac942bf49d2e5f1e92807865227a86fd",
+    "location": "/exemplar/line"
+  },
+  "/assets/sample-logo": {
+    "kind": "source",
+    "artifact": "artifact-be653c0b6d0d153abf3b7518d58ae2e82aaea880923ae147c643c0c6bf0ea5e6",
+    "location": "original"
+  },
+  "/assets/sample-image": {
+    "kind": "source",
+    "artifact": "artifact-316ddc064ee909bc9255f1068c70c29db42311b1f25dcbfb85a73bb2535f0430",
+    "location": "original"
+  }
+}

@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import "../styles/global.css";
+import "../styles/exemplar-tokens.css";
+import "../styles/editorial.css";
 import Pipeline from "../components/Pipeline.tsx";
 import TheLoop from "../components/TheLoop.tsx";
 import { RESEARCH_FOUNDATION, SITE_STATS } from "../data/siteStats";
@@ -14,104 +16,60 @@ import {
 } from "lucide-react";
 ---
 
-<BaseLayout>
-  <!-- ─── Navigation ─── -->
-  <nav class="fixed top-0 left-0 right-0 z-50 border-b border-border bg-background/80 backdrop-blur-xl">
-    <div class="max-w-7xl mx-auto px-6 h-14 flex items-center justify-between">
-      <div class="flex items-center gap-8">
-        <a href="#" class="font-mono text-sm font-medium text-foreground tracking-wider uppercase">
-          exemplar
-        </a>
-        <div class="hidden sm:flex items-center gap-6">
-          <a href="https://signet.tools" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-muted hover:text-signet transition-colors">signet</a>
-          <a href="https://kindex.tools" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-muted hover:text-kindex transition-colors">kindex</a>
-          <a href="https://herald.tools" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-muted hover:text-foreground transition-colors">herald</a>
-          <a href="https://perardua.dev" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-muted hover:text-foreground transition-colors">perardua</a>
+<BaseLayout title="Exemplar — Fix the failure. Keep the lesson." description="The open-source toolchain for turning production failures into requirements the next change has to pass.">
+  <header class="editorial header">
+    <nav class="ex-wrap ex-nav" aria-label="Main navigation">
+      <a href="#" class="ex-brand"><span aria-hidden="true">✳</span> Exemplar</a>
+      <div class="ex-nav-links">
+        <a href="#example">Example</a><a href="#projects">Tools</a><a href="#evolution">Roadmap</a>
+      </div>
+      <a class="ex-source" href="https://github.com/wandercom/exemplar-stack">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+  <section class="editorial ex-hero" aria-labelledby="hero-title">
+    <div class="ex-wrap ex-hero-grid">
+      <div>
+        <p class="ex-label"><span class="ex-dot"></span> An open-source engineering toolchain</p>
+        <h1 id="hero-title">Fix the failure.<br /><em>Keep the lesson.</em></h1>
+        <p class="ex-lede">Your CI tells you whether today’s change passes today’s tests. Exemplar helps you keep what a fix usually leaves behind: a requirement the next change has to pass, evidence it holds, and a record of why.</p>
+        <div class="ex-actions">
+          <a class="ex-button" href="#start">Start with one tool <span aria-hidden="true">↗</span></a>
+          <a class="ex-quiet" href="#example">See the checkout example <span aria-hidden="true">↓</span></a>
         </div>
       </div>
-      <a href="https://github.com/wandercom" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-foreground transition-colors">
-        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-        </svg>
-      </a>
+      <section id="example" class="ex-evidence" aria-labelledby="example-title">
+        <div class="ex-sheet-top"><span>EX. 01 / CHECKOUT RETRY</span><span>ILLUSTRATIVE</span></div>
+        <h2 id="example-title">A timeout is not a decline.</h2>
+        <fieldset class="ex-steps">
+          <legend class="sr-only">Walk through the checkout retry example</legend>
+          <input type="radio" id="signal" name="retry-example" checked /><label for="signal">01 Signal</label>
+          <input type="radio" id="contract" name="retry-example" /><label for="contract">02 Contract</label>
+          <input type="radio" id="evidence" name="retry-example" /><label for="evidence">03 Proof</label>
+          <div class="ex-panels">
+            <div class="ex-panel ex-signal"><p class="ex-step-name">THE FAILURE</p><p>A payment succeeds, but the response never arrives. The retry treats silence as failure and charges the guest again.</p><p class="ex-oracle">Timeout → outcome unknown</p></div>
+            <div class="ex-panel ex-contract"><p class="ex-step-name">THE RULE</p><p>Retry the same attempt. If payment already succeeded, recover the original result without charging again.</p><p class="ex-oracle">Same attempt → same outcome</p></div>
+            <div class="ex-panel ex-proof"><p class="ex-step-name">THE INDEPENDENT CHECK</p><p>Drop the reply after payment succeeds. Retry. Verify that the original receipt returns and exactly one charge exists.</p><p class="ex-oracle">One receipt. One charge.</p></div>
+          </div>
+        </fieldset>
+      </section>
     </div>
-  </nav>
-
-  <!-- ─── Hero (pain-led rewrite) ─── -->
-  <section class="relative min-h-screen flex flex-col items-center justify-center pt-14 overflow-hidden">
-    <!-- Grid texture -->
-    <div class="absolute inset-0 grid-texture opacity-40"></div>
-    <!-- Radial glow -->
-    <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[600px] bg-gradient-radial from-white/[0.03] to-transparent rounded-full blur-3xl"></div>
-
-    <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
-      <div class="mb-6">
-        <span class="inline-flex items-center gap-2 font-mono text-xs text-muted border border-border rounded-full px-4 py-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-governance animate-pulse"></span>
-          OPEN SOURCE
-        </span>
-      </div>
-
-      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.12] mb-6">
-        Your CI passes. Production breaks.
-        <br />
-        <span class="text-transparent bg-clip-text bg-gradient-to-r from-foreground via-foreground/80 to-muted">
-          The contract that caused it never gets fixed.
-        </span>
-      </h1>
-
-      <p class="text-lg sm:text-xl text-muted max-w-2xl mx-auto mb-10 font-light">
-        Exemplar brings together {SITE_STATS.properTools} proper tools for connecting production signals to reviewed contracts and tests.
-      </p>
-
-      <p class="text-sm text-muted max-w-2xl mx-auto mb-8">Core tooling is maintained by <a href="https://github.com/wandercom/exemplar-stack" class="underline hover:text-foreground">Wander</a>. The ecosystem also includes independent projects such as Signet, Herald, and Stigmergy.</p>
-
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-8">
-        <a href="#start" class="group flex items-center gap-2 px-6 py-3 bg-foreground text-background font-medium text-sm rounded-md hover:bg-foreground/90 transition-colors">
-          Start with one tool
-          <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-        </a>
-        <a href="#pipeline" class="group flex items-center gap-2 px-6 py-3 border border-border text-muted font-medium text-sm rounded-md hover:border-border-bright hover:text-foreground transition-colors">
-          Explore the Stack
-          <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-        </a>
-        <a href="https://github.com/wandercom" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-6 py-3 border border-border text-muted font-medium text-sm rounded-md hover:border-border-bright hover:text-foreground transition-colors">
-          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-          </svg>
-          View on GitHub
-        </a>
-      </div>
-
-      <a href="#evolution" class="inline-block mb-8 font-mono text-xs text-governance underline underline-offset-4 hover:text-foreground">
-        Read the evolution roadmap
-      </a>
-
-      <div class="flex items-center justify-center gap-8 sm:gap-12">
-        <div class="text-center">
-          <p class="font-mono text-2xl sm:text-3xl font-medium text-foreground">{SITE_STATS.activeResearchPapers}</p>
-          <p class="font-mono text-xs text-muted uppercase tracking-wider mt-1">papers</p>
-        </div>
-        <div class="text-center">
-          <p class="font-mono text-2xl sm:text-3xl font-medium text-foreground">{SITE_STATS.tests}</p>
-          <p class="font-mono text-xs text-muted uppercase tracking-wider mt-1">tests</p>
-        </div>
-        <div class="text-center">
-          <p class="font-mono text-2xl sm:text-3xl font-medium text-foreground">{SITE_STATS.properTools}</p>
-          <p class="font-mono text-xs text-muted uppercase tracking-wider mt-1">proper tools</p>
-        </div>
-        <div class="text-center">
-          <p class="font-mono text-2xl sm:text-3xl font-medium text-foreground">{SITE_STATS.languages}</p>
-          <p class="font-mono text-xs text-muted uppercase tracking-wider mt-1">languages</p>
-        </div>
+  </section>
+  <section class="editorial ex-path" aria-labelledby="path-title">
+    <div class="ex-wrap">
+      <p class="ex-label">THE TOOLS YOU CAN USE TODAY</p>
+      <h2 id="path-title">Start where the lesson gets lost.</h2>
+      <div class="ex-tools">
+        <a href="https://github.com/wandercom/sentinel"><span>01 / TRACE</span><strong>Sentinel ↗</strong><p>Connect the failure you observed to the change worth investigating.</p></a>
+        <a href="https://pact.tools"><span>02 / SPECIFY</span><strong>Pact ↗</strong><p>Write down what has to remain true in a contract you can check.</p></a>
+        <a href="https://labs.wander.com/tech/chiron"><span>03 / VERIFY</span><strong>Chiron ↗</strong><p>Build and test separately. Get a candidate with evidence and gaps.</p></a>
+        <a href="https://kindex.tools"><span>04 / REMEMBER</span><strong>Kindex ↗</strong><p>Keep the decision and the reason available to the next engineer or agent.</p></a>
       </div>
     </div>
-
-    <!-- Bottom fade -->
-    <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent"></div>
   </section>
 
-  <section id="evolution" aria-labelledby="evolution-title" class="scroll-mt-14 py-24 border-y border-border">
+  <section id="evolution" aria-labelledby="evolution-title" class="ex-roadmap scroll-mt-14 py-24 border-y border-border">
     <div class="max-w-5xl mx-auto px-6">
       <p class="font-mono text-xs text-governance uppercase tracking-widest mb-4">Roadmap · Contract-guided evolution</p>
       <h2 id="evolution-title" class="text-3xl sm:text-4xl font-bold tracking-tight mb-5">Evolve the software. Don’t let it rewrite the judge.</h2>
@@ -173,6 +131,7 @@ import {
         <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">
           The complete stack
         </h2>
+        <p class="mt-4 text-sm text-muted">Project inventory: {SITE_STATS.tests} tests across {SITE_STATS.languages} languages.</p>
       </div>
 
       <div class="space-y-16">
@@ -666,6 +625,8 @@ import {
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ─── Footer (Static) ─── -->
   <footer class="border-t border-border py-16">
