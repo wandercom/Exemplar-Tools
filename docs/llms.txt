@@ -10,7 +10,7 @@ Exemplar is an open-source engineering governance stack created by Jeremy McEnti
 
 ## Key Numbers
 
-- 26 active research papers and 8 books providing the theoretical foundation
+- 26 active research papers and 4 professional books providing the theoretical foundation
 - 15,000+ automated tests across the stack
 - 23 proper tools
 - 6 programming languages (Python, Rust, JavaScript, HTML, TypeScript, multi-language SDKs)
@@ -66,7 +66,7 @@ The [evolution roadmap](https://exemplar.tools/#evolution) applies the AlphaEvol
 
 ## Research Foundation
 
-The stack is built on 26 active research papers and 8 books by Jeremy McEntire, published at perardua.dev. Key works include:
+The stack is built on 26 active research papers and 4 professional books by Jeremy McEntire: Privacy, The Cage and the Mirror, Applied Synthesis, and Beyond Code. Key works:
 - Organizational Physics of Multi-Agent AI (OT-4)
 - Ambient Structure Discovery (OT-5)
 - Emergence: Programming paradigm for constraint-shaped agency (OT-6)

@@ -5,7 +5,7 @@ import "../styles/exemplar-tokens.css";
 import "../styles/editorial.css";
 import Pipeline from "../components/Pipeline.tsx";
 import TheLoop from "../components/TheLoop.tsx";
-import { RESEARCH_FOUNDATION, SITE_STATS } from "../data/siteStats";
+import { PROFESSIONAL_BOOKS, RESEARCH_FOUNDATION, SITE_STATS } from "../data/siteStats";
 import {
   Shield, Brain, Eye, Lock, FileCheck,
   Database, BookOpen, Layers,
@@ -505,6 +505,9 @@ import {
         <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">
           {RESEARCH_FOUNDATION}
         </h2>
+        <p class="mt-4 text-muted">
+          Jeremy McEntire’s professional books: {new Intl.ListFormat("en", { style: "long", type: "conjunction" }).formatToParts(PROFESSIONAL_BOOKS).map((part) => part.type === "element" ? <em>{part.value}</em> : part.value)}.
+        </p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
