@@ -66,7 +66,7 @@ import {
 
       <p class="text-sm text-muted max-w-2xl mx-auto mb-8">Core tooling is maintained by <a href="https://github.com/wandercom/exemplar-stack" class="underline hover:text-foreground">Wander</a>. The ecosystem also includes independent projects such as Signet, Herald, and Stigmergy.</p>
 
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-20">
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-8">
         <a href="#start" class="group flex items-center gap-2 px-6 py-3 bg-foreground text-background font-medium text-sm rounded-md hover:bg-foreground/90 transition-colors">
           Start with one tool
           <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
@@ -82,6 +82,10 @@ import {
           View on GitHub
         </a>
       </div>
+
+      <a href="#evolution" class="inline-block mb-8 font-mono text-xs text-governance underline underline-offset-4 hover:text-foreground">
+        Read the evolution roadmap
+      </a>
 
       <div class="flex items-center justify-center gap-8 sm:gap-12">
         <div class="text-center">
@@ -105,6 +109,51 @@ import {
 
     <!-- Bottom fade -->
     <div class="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent"></div>
+  </section>
+
+  <section id="evolution" aria-labelledby="evolution-title" class="scroll-mt-14 py-24 border-y border-border">
+    <div class="max-w-5xl mx-auto px-6">
+      <p class="font-mono text-xs text-governance uppercase tracking-widest mb-4">Roadmap · Contract-guided evolution</p>
+      <h2 id="evolution-title" class="text-3xl sm:text-4xl font-bold tracking-tight mb-5">Evolve the software. Don’t let it rewrite the judge.</h2>
+      <p class="text-muted leading-relaxed max-w-3xl mb-4">
+        A production signal can tell you where to look, not what to maximize. Checkout conversion can rise because you removed a needless step, or because you hid the total. The number can’t tell you which product you built.
+      </p>
+      <p class="text-muted leading-relaxed max-w-3xl mb-10">
+        Our direction is to apply the search pattern behind <a href="https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/" class="underline underline-offset-4 hover:text-foreground">Google DeepMind’s AlphaEvolve</a> to whole software systems: generate competing changes, evaluate them against the same baseline, and iterate on survivors. Where <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/" class="underline underline-offset-4 hover:text-foreground">Google Labs’ Stitch Loop</a> uses live metrics to guide ongoing product improvement, Exemplar’s proposed loop starts by asking what must remain true even if a metric improves.
+      </p>
+
+      <ol class="grid sm:grid-cols-2 gap-4 mb-10">
+        <li class="border border-border rounded-lg p-5 bg-card">
+          <p class="font-mono text-xs text-governance mb-2">01 · Frame</p>
+          <h3 class="font-semibold mb-2">Turn a signal into a question.</h3>
+          <p class="text-sm text-muted leading-relaxed">Sentinel helps trace a production symptom to the change or contract in question. Constrain helps the owner name the intended behavior, boundaries, and tradeoffs. Kindex brings forward prior decisions and failures.</p>
+        </li>
+        <li class="border border-border rounded-lg p-5 bg-card">
+          <p class="font-mono text-xs text-governance mb-2">02 · Search</p>
+          <h3 class="font-semibold mb-2">Make candidates compete.</h3>
+          <p class="text-sm text-muted leading-relaxed">Chiron runs separate coding and testing roles. Generate several bounded changes, compare them with doing nothing, and carry forward more than one viable approach when the tradeoffs differ. Stop if none earns promotion.</p>
+        </li>
+        <li class="border border-border rounded-lg p-5 bg-card">
+          <p class="font-mono text-xs text-governance mb-2">03 · Judge</p>
+          <h3 class="font-semibold mb-2">Treat contracts as conditions, not points.</h3>
+          <p class="text-sm text-muted leading-relaxed">Use reviewed Pact contracts, independent acceptance cases, and reserved integration tests. Reject a candidate that violates a required invariant, regardless of its score. Use measures such as latency and cost to compare changes that satisfy those conditions. Keep the evaluator out of the candidate’s write scope.</p>
+        </li>
+        <li class="border border-border rounded-lg p-5 bg-card">
+          <p class="font-mono text-xs text-governance mb-2">04 · Learn</p>
+          <h3 class="font-semibold mb-2">Ship the evidence with the change.</h3>
+          <p class="text-sm text-muted leading-relaxed">Carry the baseline, exact revision, test results and gaps into review. An approved change gets a bounded rollout and a rollback path. Production observations feed the next question, and Kindex records the decision and why it was made.</p>
+        </li>
+      </ol>
+
+      <div class="border-l-2 border-governance/40 pl-5 mb-5 max-w-3xl">
+        <p class="font-semibold mb-2">For example: a guest retries after a payment times out.</p>
+        <p class="text-sm text-muted leading-relaxed">A dashboard may reward the fastest retry. The contract asks whether a guest can be charged twice and whether an uncertain payment remains recoverable. Test both across checkout and payments with a disposable fixture before comparing latency. If neither candidate can show those outcomes, keep the baseline.</p>
+      </div>
+      <p class="text-muted leading-relaxed max-w-3xl mb-4">
+        Passing tests proves only what those tests exercise. Search can find a loophole in a contract just as readily as in a metric. If that happens, the owner revises the contract in a separate, reviewable change and the candidates run again. The system can propose a better judge. It cannot appoint one.
+      </p>
+      <p class="text-sm text-muted max-w-3xl"><strong class="text-foreground">Status:</strong> This is the strategy for connecting the tools, not a claim that the whole loop ships today or that it can release changes without review.</p>
+    </div>
   </section>
 
   <!-- ─── Pipeline (React Island) ─── -->
