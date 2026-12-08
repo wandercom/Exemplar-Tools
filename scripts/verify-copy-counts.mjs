@@ -21,7 +21,7 @@ const forbidden = [
   "25 Papers",
   "24 papers",
   "24 Papers",
-  "7 books",
+  "7 books", "8 books", "8 Books",
   "7 Books",
 ];
 

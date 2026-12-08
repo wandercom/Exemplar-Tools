@@ -506,7 +506,7 @@ import {
           {RESEARCH_FOUNDATION}
         </h2>
         <p class="mt-4 text-muted">
-          Jeremy McEntire’s professional books: {PROFESSIONAL_BOOKS.map((title, i) => <><em>{title}</em>{i === PROFESSIONAL_BOOKS.length - 1 ? "." : i === PROFESSIONAL_BOOKS.length - 2 ? ", and " : ", "}</>)}
+          Jeremy McEntire’s professional books: {new Intl.ListFormat("en", { style: "long", type: "conjunction" }).formatToParts(PROFESSIONAL_BOOKS).map((part) => part.type === "element" ? <em>{part.value}</em> : part.value)}.
         </p>
       </div>
 

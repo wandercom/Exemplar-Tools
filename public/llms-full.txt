@@ -129,7 +129,7 @@ Cross-cutting layers:
 
 ### Research Foundation
 
-Built on 26 active research papers and 4 professional books by Jeremy McEntire: Privacy, The Cage and the Mirror, Applied Synthesis, and Beyond Code. Selected research papers:
+Built on 26 active research papers and 4 professional books by Jeremy McEntire: Privacy, The Cage and the Mirror, Applied Synthesis, and Beyond Code. Key works:
 - Organizational Physics of Multi-Agent AI (OT-4)
 - Ambient Structure Discovery (OT-5)
 - Emergence: Programming paradigm for constraint-shaped agency (OT-6)
