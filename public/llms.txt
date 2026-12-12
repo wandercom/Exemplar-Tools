@@ -1,12 +1,12 @@
 # Exemplar
 
-> 23 proper tools forming a closed-loop engineering governance stack.
+> Engineering tools for tracing failures, writing reviewed contracts, and testing behavior independently.
 
 Core tooling is maintained by Wander (https://github.com/wandercom/exemplar-stack). Signet, Herald, and Stigmergy remain independent projects; repository links identify their current homes.
 
 ## What is Exemplar?
 
-Exemplar is an open-source engineering governance stack created by Jeremy McEntire. It consists of 23 proper tools that form a closed loop: from constraint specification, through code generation and deployment, to production monitoring and contract tightening. Production evidence can reveal where a reviewed contract or regression test needs to change.
+Exemplar is an open-source engineering governance stack created by Jeremy McEntire. Its tools cover constraint specification, implementation, validation, and production observation. Connecting them into an end-to-end evolution loop is roadmap work. Production evidence can reveal where a reviewed contract or regression test needs to change.
 
 ## Key Numbers
 
