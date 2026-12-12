@@ -1,12 +1,12 @@
 # Exemplar Tools
 
-The engineering stack that governs itself.
+Fix the failure. Keep the lesson.
 
 **[exemplar.tools](https://exemplar.tools)**
 
 ## What is this?
 
-Exemplar is the umbrella site for a 23-tool open-source engineering stack that forms a closed governance loop — from constraint specification through code generation, deployment, production observation, and contract tightening.
+Exemplar is the umbrella site for a suite of engineering tools for a reviewed feedback loop — from constraint specification through code generation, deployment, production observation, and contract tightening.
 
 ### The Stack
 

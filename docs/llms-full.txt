@@ -1,6 +1,6 @@
 # Exemplar Tools
 
-The engineering stack that governs itself.
+Fix the failure. Keep the lesson.
 
 **[exemplar.tools](https://exemplar.tools)**
 
@@ -105,8 +105,9 @@ MIT
 **Audit & Quality**
 - **Webprobe** — Site state-graph auditor with browser metrics, security checks,
   visual review, and interactive testing.
-- **Advocate** — Six-persona adversarial review engine for code, design docs,
-  and architecture decisions.
+- **Advocate** — Run selectable review lenses on code, designs, and architecture decisions.
+  The Helland lens examines ownership, authority, and reconciliation. The report
+  surfaces reviewer disagreements instead of hiding them in an aggregate verdict.
 
 ### The Closed Loop Pipeline
 
@@ -129,8 +130,7 @@ Cross-cutting layers:
 
 ### Research Foundation
 
-Built on 26 active research papers and 8 books by Jeremy McEntire, published at
-[perardua.dev](https://perardua.dev). Key works:
+Built on 26 active research papers and 4 professional books by Jeremy McEntire: Privacy, The Cage and the Mirror, Applied Synthesis, and Beyond Code. Key works:
 - Organizational Physics of Multi-Agent AI (OT-4)
 - Ambient Structure Discovery (OT-5)
 - Emergence: Programming paradigm for constraint-shaped agency (OT-6)
@@ -138,7 +138,7 @@ Built on 26 active research papers and 8 books by Jeremy McEntire, published at
 
 ### Key Numbers
 
-- 26 active research papers and 8 books providing the theoretical foundation
+- 26 active research papers and 4 professional books providing the theoretical foundation
 - 15,000+ automated tests across the stack
 - 23 proper tools
 - 6 programming languages (Python, Rust, JavaScript, HTML, TypeScript,

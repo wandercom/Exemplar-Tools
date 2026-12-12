@@ -2,10 +2,11 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import "../styles/global.css";
 import "../styles/exemplar-tokens.css";
+import "../styles/workbench-tokens.css";
 import "../styles/editorial.css";
 import Pipeline from "../components/Pipeline.tsx";
 import TheLoop from "../components/TheLoop.tsx";
-import { RESEARCH_FOUNDATION, SITE_STATS } from "../data/siteStats";
+import { PROFESSIONAL_BOOKS, RESEARCH_FOUNDATION, SITE_STATS } from "../data/siteStats";
 import {
   Shield, Brain, Eye, Lock, FileCheck,
   Database, BookOpen, Layers,
@@ -16,7 +17,7 @@ import {
 } from "lucide-react";
 ---
 
-<BaseLayout title="Exemplar — Fix the failure. Keep the lesson." description="The open-source toolchain for turning production failures into requirements the next change has to pass.">
+<BaseLayout title="Exemplar — Fix the failure. Keep the lesson." description="Engineering tools that turn production failures into reviewed contracts and independent tests.">
   <header class="editorial header">
     <nav class="ex-wrap ex-nav" aria-label="Main navigation">
       <a href="#" class="ex-brand"><span aria-hidden="true">✳</span> Exemplar</a>
@@ -31,16 +32,16 @@ import {
   <section class="editorial ex-hero" aria-labelledby="hero-title">
     <div class="ex-wrap ex-hero-grid">
       <div>
-        <p class="ex-label"><span class="ex-dot"></span> An open-source engineering toolchain</p>
+        <p class="ex-label">An engineering toolchain for the agent era</p>
         <h1 id="hero-title">Fix the failure.<br /><em>Keep the lesson.</em></h1>
-        <p class="ex-lede">Your CI tells you whether today’s change passes today’s tests. Exemplar helps you keep what a fix usually leaves behind: a requirement the next change has to pass, evidence it holds, and a record of why.</p>
+        <p class="ex-lede">A production failure should teach your software something. Trace what went wrong, turn the lesson into a contract, and require the next change to prove it still holds.</p>
         <div class="ex-actions">
-          <a class="ex-button" href="#start">Start with one tool <span aria-hidden="true">↗</span></a>
-          <a class="ex-quiet" href="#example">See the checkout example <span aria-hidden="true">↓</span></a>
+          <a class="ex-button" href="#start">Explore the toolchain <span aria-hidden="true">↓</span></a>
+          <a class="ex-quiet" href="#example">Try the checkout example</a>
         </div>
       </div>
       <section id="example" class="ex-evidence" aria-labelledby="example-title">
-        <div class="ex-sheet-top"><span>EX. 01 / CHECKOUT RETRY</span><span>ILLUSTRATIVE</span></div>
+        <div class="ex-sheet-top"><span><i aria-hidden="true"></i> Checkout retry</span><span>Worked example</span></div>
         <h2 id="example-title">A timeout is not a decline.</h2>
         <fieldset class="ex-steps">
           <legend class="sr-only">Walk through the checkout retry example</legend>
@@ -121,17 +122,18 @@ import {
   <TheLoop client:visible />
 
   <!-- ─── Project Cards (Static) ─── -->
-  <section id="projects" class="py-32 relative">
+  <section id="projects" class="ex-catalog py-24 relative">
     <div class="absolute inset-0 grid-texture opacity-15"></div>
     <div class="relative z-10 max-w-7xl mx-auto px-6">
       <div class="text-center mb-4">
-        <span class="font-mono text-xs text-muted uppercase tracking-widest">{SITE_STATS.properTools} Proper Tools</span>
+        <span class="font-mono text-xs text-muted uppercase tracking-widest">Tool directory</span>
       </div>
       <div class="text-center mb-16">
         <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">
-          The complete stack
+          Find the right tool for the job
         </h2>
-        <p class="mt-4 text-sm text-muted">Project inventory: {SITE_STATS.tests} tests across {SITE_STATS.languages} languages.</p>
+        <p class="mt-4 text-sm text-muted">Trace a failure, define a guarantee, test a change, or challenge a design.</p>
+        <p class="mt-2 font-mono text-xs text-muted">Inventory snapshot: {SITE_STATS.properTools} tools · {SITE_STATS.tests} tests · {SITE_STATS.languages} languages</p>
       </div>
 
       <div class="space-y-16">
@@ -476,7 +478,7 @@ import {
                 <span class="font-mono text-[10px] px-2 py-0.5 rounded text-blue-400 bg-blue-400/10">Python</span>
               </div>
             </a>
-            <a href="https://github.com/wandercom/advocate" target="_blank" rel="noopener noreferrer" class="block p-5 rounded-lg border bg-card hover:bg-card-hover transition-all duration-200 group border-audit/20 hover:shadow-lg hover:shadow-black/20 hover:-translate-y-0.5">
+            <a id="advocate" href="https://github.com/wandercom/advocate" target="_blank" rel="noopener noreferrer" class="block p-5 rounded-lg border bg-card hover:bg-card-hover transition-all duration-200 group border-audit/20 hover:shadow-lg hover:shadow-black/20 hover:-translate-y-0.5">
               <div class="flex items-start justify-between mb-3">
                 <div class="flex items-center gap-2.5">
                   <Users className="w-4 h-4 text-audit opacity-60" />
@@ -484,7 +486,7 @@ import {
                 </div>
                 <ExternalLink className="w-3.5 h-3.5 text-dim opacity-0 group-hover:opacity-100 transition-opacity" />
               </div>
-              <p class="text-xs text-muted leading-relaxed mb-3">Six-persona adversarial review engine. Red Team, Adversarial, Sage, User, SME, and Good Friend attack code from different angles simultaneously. Disagreement detection surfaces tensions worth examining.</p>
+              <p class="text-xs text-muted leading-relaxed mb-3">Pressure-test a design, decision, or code change before you commit to it. Run the full review panel or pick a lens. The Helland lens asks who owns the data, who decides, and how the system recovers when services disagree. Advocate shows where reviewers disagree instead of averaging them into a verdict.</p>
               <div class="flex items-center gap-2">
                 <span class="font-mono text-[10px] px-2 py-0.5 rounded text-blue-400 bg-blue-400/10">Python</span>
               </div>
@@ -505,6 +507,7 @@ import {
         <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">
           {RESEARCH_FOUNDATION}
         </h2>
+        <p class="mt-4 text-muted">Jeremy McEntire’s professional books: {new Intl.ListFormat("en").formatToParts(PROFESSIONAL_BOOKS).map((part) => part.type === "element" ? <em>{part.value}</em> : part.value)}.</p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
@@ -538,7 +541,7 @@ import {
             Read on perardua.dev <ExternalLink className="w-3 h-3" />
           </span>
         </a>
-        <a href="https://perardua.dev/books" target="_blank" rel="noopener noreferrer" class="block p-6 rounded-lg border border-border bg-card hover:bg-card-hover hover:border-border-bright transition-all group">
+        <a href="https://perardua.dev/research" target="_blank" rel="noopener noreferrer" class="block p-6 rounded-lg border border-border bg-card hover:bg-card-hover hover:border-border-bright transition-all group">
           <div class="flex items-center gap-2 mb-3">
             <span class="font-mono text-[10px] text-muted bg-surface px-2 py-0.5 rounded">Monograph</span>
           </div>
@@ -663,7 +666,7 @@ import {
           <div class="space-y-2.5">
             <a href="https://perardua.dev/research" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">Papers</a>
             <a href="https://perardua.dev/essays" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">Essays</a>
-            <a href="https://perardua.dev/books" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">Books</a>
+            <a href="https://perardua.dev/books" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">Professional books</a>
           </div>
         </div>
         <div>
