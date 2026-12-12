@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #0a0a0f;
-  --color-surface: #0e0e16;
-  --color-card: #13131e;
-  --color-card-hover: #191928;
-  --color-border: #1e1e30;
-  --color-border-bright: #2a2a42;
-  --color-foreground: #e8e6e3;
-  --color-muted: #6b6980;
-  --color-dim: #3d3b50;
-  --color-signet: #c9a227;
+  --color-background: #0c1420;
+  --color-surface: #101b29;
+  --color-card: #121e2d;
+  --color-card-hover: #17283a;
+  --color-border: #2f4054;
+  --color-border-bright: #4c637b;
+  --color-foreground: #eef5fa;
+  --color-muted: #aebdcb;
+  --color-dim: #8b9eaf;
+  --color-signet: #e8c775;
   --color-signet-dim: rgba(201, 162, 39, 0.12);
-  --color-kindex: #3b82f6;
+  --color-kindex: #90beff;
   --color-kindex-dim: rgba(59, 130, 246, 0.12);
-  --color-governance: #10b981;
+  --color-governance: #83e4c3;
   --color-governance-dim: rgba(16, 185, 129, 0.12);
-  --color-audit: #f97316;
+  --color-audit: #ffbd89;
   --color-audit-dim: rgba(249, 115, 22, 0.12);
-  --color-optimize: #f59e0b;
+  --color-optimize: #f4cb86;
   --color-optimize-dim: rgba(245, 158, 11, 0.12);
-  --color-danger: #ef4444;
+  --color-danger: #ff9d9d;
   --font-display: 'Instrument Sans', system-ui, sans-serif;
   --font-mono: 'DM Mono', 'JetBrains Mono', monospace;
   --font-code: 'JetBrains Mono', monospace;
@@ -72,7 +72,9 @@ body {
 /* Grid noise texture */
 .grid-texture {
   background-image:
-    linear-gradient(rgba(30, 30, 48, 0.5) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(30, 30, 48, 0.5) 1px, transparent 1px);
+    linear-gradient(rgba(64, 87, 110, 0.35) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(64, 87, 110, 0.35) 1px, transparent 1px);
   background-size: 60px 60px;
 }
+
+:where(a, button):focus-visible { outline: 2px solid #83e4c3; outline-offset: 3px; }

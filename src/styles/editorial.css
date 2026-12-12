@@ -75,3 +75,65 @@
 .ex-roadmap .text-governance { color: #b6d9ad; }
 .ex-roadmap .bg-card { background-color: #28322a; }
 .ex-roadmap .border-border { border-color: #505a51; }
+
+/* Workbench: Hylonome's 8px rhythm and 10px surface radius; dark semantic
+   colors are mapped here to the actual Exemplar content, not the sample site. */
+.editorial {
+  --paper: #0c1420;
+  --ink: #eef5fa;
+  --accent: #83e4c3;
+  --soft: #121e2d;
+  --muted-ink: #aebdcb;
+  --rule: #33485b;
+}
+.header { background: #0c1420; }
+.ex-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+.ex-brand span { color: var(--accent); }
+.ex-nav-links { font-family: var(--font-display); font-size: .9rem; }
+.ex-source { color: #a5c9ed; }
+.ex-hero {
+  background-color: var(--paper);
+  background-image: linear-gradient(90deg, #33485b26 1px, transparent 1px), linear-gradient(#33485b26 1px, transparent 1px);
+  background-size: 44px 44px;
+  padding-block: clamp(4rem, 8vw, 7.5rem);
+}
+.ex-hero h1 { font-family: var(--font-display); font-size: clamp(3.15rem, 6.2vw, 6rem); font-weight: 700; line-height: .99; letter-spacing: -.057em; }
+.ex-hero h1 em { color: inherit; font-weight: inherit; font-style: normal; }
+.ex-label { text-transform: none; letter-spacing: .015em; }
+.ex-button { color: var(--paper); background: var(--accent); border-radius: calc(var(--exd-shape-radius) * .65); padding-inline: var(--exd-space-double); }
+.ex-button:hover { background: #b1f5de; }
+.ex-quiet { color: var(--ink); border-bottom: 1px solid var(--rule); }
+.ex-evidence { background: var(--soft); border-radius: var(--exd-shape-radius); border-top: 1px solid var(--rule); box-shadow: 0 16px 45px #03080f55; }
+.ex-evidence h2 { font-family: var(--font-display); font-weight: 650; letter-spacing: -.043em; }
+.ex-sheet-top i { display: inline-block; width: .55rem; aspect-ratio: 1; border-radius: 50%; background: var(--accent); margin-inline-end: .5rem; }
+.ex-steps { gap: 4px; }
+.ex-steps label { border-radius: 5px; color: var(--muted-ink); }
+.ex-steps label:hover { background: #17283a; color: var(--ink); }
+.ex-steps input:checked + label { background: #1f393c; color: #d5fff0; border-color: #608b85; }
+.ex-oracle { color: #a6decf; background: #0d1724; border: 1px solid var(--rule); border-radius: 5px; padding: .7rem .8rem; }
+.ex-panel { min-height: 10.5rem; }
+.ex-path { padding-bottom: 4rem; }
+.ex-path h2 { font-family: var(--font-display); font-weight: 650; letter-spacing: -.055em; }
+.ex-tools { border-radius: var(--exd-shape-radius); overflow: clip; }
+.ex-tools a { outline-offset: -3px !important; }
+.ex-roadmap { background: #121e2d; color: #eef5fa; }
+.ex-roadmap .text-muted { color: #aebdcb; }
+.ex-roadmap .text-foreground { color: #eef5fa; }
+.ex-roadmap .text-governance { color: #83e4c3; }
+.ex-roadmap .bg-card { background-color: #17283a; }
+.ex-roadmap .border-border { border-color: #33485b; }
+.ex-catalog h3 { font-size: 1rem; }
+.ex-catalog h3 + p, .ex-catalog a > p { font-size: .9rem; }
+.ex-catalog #advocate { border-color: #718fa9; background: #17283a; scroll-margin-top: 1rem; }
+.ex-catalog #advocate:hover { background: #22374c; }
+@media (max-width: 400px) {
+  .ex-hero h1 { font-size: clamp(2.65rem, 13vw, 3.15rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+@media (max-width: 400px) {
+  .ex-nav { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 0 .65rem; }
+  .ex-nav-links { grid-column: 1 / -1; grid-row: 2; justify-content: space-between; }
+  .ex-source { grid-column: 2; grid-row: 1; justify-self: end; }
+}
