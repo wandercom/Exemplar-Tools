@@ -110,8 +110,8 @@ MIT
 
 1. **Specify** — Constrain, Ledger, and Covenant extract project boundaries,
    schema obligations, and runtime contracts.
-2. **Build** — Pact generates contracts, tests, and implementations; Stack
-   Smoke verifies integration.
+2. **Build** — Pact generates contracts and executable tests. Pact-managed implementation requires
+   `--implement`. Stack Smoke verifies integration.
 3. **Deploy** — Baton orchestrates deployment with self-healing topologies;
    Aegis budgets blocking calls and Scram provides last-resort rollback.
 4. **Observe** — Sentinel, Arbiter, Vigil, Witness, and Kindex monitor
