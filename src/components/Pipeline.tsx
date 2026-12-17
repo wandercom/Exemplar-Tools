@@ -32,7 +32,7 @@ const stages = [
     label: "BUILD",
     color: "governance",
     projects: [
-      { name: "Pact", desc: "Contract-first multi-agent framework. 10-phase pipeline, 1,814 tests." },
+      { name: "Pact", desc: "Contracts and executable tests by default. Implementation requires an explicit opt-in." },
       { name: "Stack Smoke", desc: "Cross-stack smoke tests prove the tool suite works together." },
     ],
   },
