@@ -23,13 +23,13 @@ Exemplar is an open-source engineering governance stack created by Jeremy McEnti
 - **Agent-Safe**: SPL authorization language. Six SDK implementations, ~2us evaluation.
 
 ### Intelligence (kindex.tools)
-- **Kindex**: Persistent knowledge graph for AI-assisted workflows. 37 MCP tools, hybrid FTS5+graph search. Python, 930 tests.
+- **Kindex**: Save project decisions and their sources in a local knowledge graph. Retrieve them across sessions through the CLI or MCP.
 - **Apprentice**: Adaptive model distillation. Routes between frontier API and local fine-tuned model. Python, 2,628 tests.
 - **Chronicler**: Event collection and story assembly.
 - **Transmogrifier**: Register-aware prompt translation for model- and task-specific output quality.
 
 ### Governance
-- **Pact**: Contract-first multi-agent software engineering. 10-phase pipeline. Python, 1,814 tests.
+- **Pact**: Plan component contracts and executable tests before coding. Hand off the plan or explicitly enable implementation.
 - **Constrain**: Interactive constraint elicitation. Python, 259 tests.
 - **Baton**: Cloud-agnostic circuit orchestration. Python, 804 tests.
 - **Arbiter**: Trust enforcement with append-only ledger.
@@ -51,7 +51,7 @@ Exemplar is an open-source engineering governance stack created by Jeremy McEnti
 ## The Closed Loop Pipeline
 
 1. **Specify** — Constrain, Ledger, and Covenant extract boundaries, schema obligations, and runtime contracts
-2. **Build** — Pact generates contracts, tests, and implementations; Stack Smoke verifies integration
+2. **Build** — Pact generates contracts and executable tests; Pact-managed implementation requires `--implement`. Stack Smoke verifies integration.
 3. **Deploy** — Baton orchestrates deployment; Aegis budgets blocking calls; Scram provides last-resort rollback
 4. **Observe** — Sentinel, Arbiter, Vigil, Witness, and Kindex monitor production and coordinate judgment
 5. **Tighten** — Production evidence informs reviewed contracts and regression tests
