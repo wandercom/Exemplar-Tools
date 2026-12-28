@@ -1,0 +1,11 @@
+---
+import { SISTER_SITES } from "../data/siteNav";
+---
+<section class="editorial px-sisters" aria-labelledby="sisters-title">
+  <div class="ex-wrap">
+    <h2 id="sisters-title">The rest of the family</h2>
+    <ul>
+      {SISTER_SITES.map((s) => <li><a href={s.href}><strong>{s.name}</strong><span>{s.host}</span></a><p>{s.line}</p></li>)}
+    </ul>
+  </div>
+</section>

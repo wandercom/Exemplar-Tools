@@ -1,0 +1,95 @@
+---
+import ProjectLayout from "../layouts/ProjectLayout.astro";
+---
+<ProjectLayout
+  title="Simulacrum: a sparring partner for engineering judgment"
+  description="Bring a design, a decision or a hard conversation. Simulacrum finds the assumption your answer depends on and asks what happens if it's wrong."
+  project="simulacrum"
+  source={{ href: "https://github.com/jmcentire/simulacrum-tools", label: "GitHub" }}
+  privacy="https://simulacrum.tools/privacy"
+  credit="MIT License"
+>
+  <Fragment slot="links"><a href="#examples">Examples</a><a href="#method">How it works</a><a href="https://simulacrum.tools/sign-in">Sign in</a></Fragment>
+
+  <section class="ex-hero">
+    <div class="ex-wrap ex-hero-grid">
+      <div>
+        <p class="ex-label">Simulacrum</p>
+        <h1>Pressure-test the decision before you make it.</h1>
+        <p class="ex-lede">Bring an architecture proposal, a call you’re unsure about or a hard conversation. Simulacrum finds the assumption your answer depends on and helps you see what happens if you’re wrong.</p>
+        <div class="ex-actions">
+          <a class="ex-button" href="#try">Use it in Claude Code</a>
+          <a class="ex-quiet" href="#examples">See what it asks</a>
+        </div>
+      </div>
+      <div class="px-panel">
+        <h3>Illustrative architecture review</h3>
+        <div class="px-chat">
+          <p><b>Proposal</b>Retry the reservation if the booking system times out.</p>
+          <p class="is-reply"><b>Simulacrum</b>A timeout says you didn’t get an answer. It doesn’t say the reservation failed. How will you find the first result before you risk making a second one?</p>
+          <p><b>What it’s testing</b>What happens if the write already went through?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="px-band is-soft" id="examples">
+    <div class="ex-wrap">
+      <h2>Bring the problem you’re working on.</h2>
+      <ul class="px-list">
+        <li><strong>Architecture review</strong><p>Start with what the system must guarantee. Then ask who owns the data and what happens when one part fails. <em>“If the event never arrives, how does the owner find and repair what’s missing?”</em></p></li>
+        <li><strong>Engineering practice</strong><p>Explain your reasoning and see which parts survive a counterexample. <em>“What result would make you abandon this explanation for the failure?”</em></p></li>
+        <li><strong>Management simulation</strong><p>Rehearse competing priorities or a difficult conversation before the stakes are real. <em>“Two teams own half the outcome. Who can make the call when they disagree?”</em></p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="px-band" id="method">
+    <div class="ex-wrap px-split">
+      <div>
+        <h2>It models how someone reasons, not how they sound.</h2>
+        <p>Simulacrum is based on Jeremy McEntire’s reasoning patterns. It sorts each turn first: a question of fact goes one way, and anything that needs judgment goes to the part that argues.</p>
+        <p>It’s a model, not Jeremy and not an authority. The decision is still yours.</p>
+      </div>
+      <ul class="px-list is-stacked" style="margin-top:0">
+        <li><strong>Question the assumption first</strong><p>Before it applies the usual advice, it names what that advice depends on and checks whether it holds here.</p></li>
+        <li><strong>Ask for the constraints</strong><p>Reviewing a system starts with what it has to live with. If you haven’t said, it asks.</p></li>
+        <li><strong>Learn the move, not the voice</strong><p>Eleven worked examples show the reasoning behind each answer, written by hand. No raw transcripts are included.</p></li>
+        <li><strong>What didn’t work is written down too</strong><p>The <a href="https://github.com/jmcentire/simulacrum-tools/blob/main/PRIMER.md">primer</a> covers eight rounds of design, including the ones that failed, so you can build one for someone else.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="px-band is-soft" id="try">
+    <div class="ex-wrap px-split">
+      <div>
+        <h2>Use it where you work.</h2>
+        <p>The plugin works in Claude Code without an account here. Give it an idea, a plan, a claim or a draft.</p>
+        <p>The web app adds a teaching mode and the management simulator. It’s invite-only for now: <a href="mailto:hello@simulacrum.tools">ask for access</a> or <a href="https://simulacrum.tools/sign-in">sign in</a>.</p>
+      </div>
+      <pre><code>git clone https://github.com/jmcentire/simulacrum-tools.git
+claude --plugin-dir ./simulacrum-tools
+
+/simulacrum:get-advice Should we split this service?</code></pre>
+    </div>
+  </section>
+
+  <section class="px-band" id="status">
+    <div class="ex-wrap">
+      <h2>Where Simulacrum stands</h2>
+      <div class="px-status">
+        <div class="is-now"><h3>Works now</h3><ul>
+          <li>The Claude Code plugin and command line</li>
+          <li>The web app and management simulator, by invitation</li>
+          <li>Code and examples under the MIT license</li>
+        </ul></div>
+        <div><h3>Not claimed</h3><ul>
+          <li>How closely it matches the real person. There’s no published accuracy figure</li>
+        </ul></div>
+        <div><h3>The research</h3><ul>
+          <li>The design is closest to <a href="https://arxiv.org/abs/2411.10109">Generative Agent Simulations of 1,000 People</a> (Park and others, 2024), building on <a href="https://arxiv.org/abs/2304.03442">Generative Agents</a> (2023)</li>
+        </ul></div>
+      </div>
+    </div>
+  </section>
+</ProjectLayout>

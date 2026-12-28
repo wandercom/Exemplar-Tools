@@ -4,8 +4,11 @@ import "../styles/global.css";
 import "../styles/exemplar-tokens.css";
 import "../styles/workbench-tokens.css";
 import "../styles/editorial.css";
+import "../styles/project.css";
 import Pipeline from "../components/Pipeline.tsx";
 import TheLoop from "../components/TheLoop.tsx";
+import ProjectTabs from "../components/ProjectTabs.astro";
+import { PROJECTS, path } from "../data/siteNav";
 import { PROFESSIONAL_BOOKS, RESEARCH_FOUNDATION, SITE_STATS } from "../data/siteStats";
 import {
   Shield, Brain, Eye, Lock, FileCheck,
@@ -27,6 +30,7 @@ import {
       <a class="ex-source" href="https://github.com/wandercom/exemplar-stack">GitHub ↗</a>
     </nav>
   </header>
+  <ProjectTabs />
 
   <main>
   <section class="editorial ex-hero" aria-labelledby="hero-title">
@@ -63,10 +67,19 @@ import {
       <h2 id="path-title">Start where the lesson gets lost.</h2>
       <div class="ex-tools">
         <a href="https://github.com/wandercom/sentinel"><span>01 / TRACE</span><strong>Sentinel ↗</strong><p>Connect the failure you observed to the change worth investigating.</p></a>
-        <a href="https://pact.tools"><span>02 / SPECIFY</span><strong>Pact ↗</strong><p>Write down what has to remain true in a contract you can check.</p></a>
+        <a href={path("/pact/")}><span>02 / SPECIFY</span><strong>Pact</strong><p>Write down what has to remain true in a contract you can check.</p></a>
         <a href="https://labs.wander.com/tech/chiron"><span>03 / VERIFY</span><strong>Chiron ↗</strong><p>Build and test separately. Get a candidate with evidence and gaps.</p></a>
         <a href="https://kindex.tools"><span>04 / REMEMBER</span><strong>Kindex ↗</strong><p>Keep the decision and the reason available to the next engineer or agent.</p></a>
       </div>
+    </div>
+  </section>
+
+  <section class="editorial ex-path px-projects" aria-labelledby="projects-here-title">
+    <div class="ex-wrap">
+      <h2 id="projects-here-title">Five projects to look at next.</h2>
+      <ul>
+        {PROJECTS.map((p) => <li><a href={path(p.to)}><strong>{p.name}</strong><span>{p.line}</span><i aria-hidden="true">→</i></a></li>)}
+      </ul>
     </div>
   </section>
 
@@ -173,7 +186,7 @@ import {
               <p class="text-xs text-muted leading-relaxed mb-3">Deterministic policy enforcement for AI agent tool calls.</p>
               <div class="flex items-center gap-2">
                 <span class="font-mono text-[10px] px-2 py-0.5 rounded text-orange-400 bg-orange-400/10">Rust</span>
-                <span class="font-mono text-[10px] text-dim">88 tests</span>
+                <span class="font-mono text-[10px] text-dim">158 tests</span>
               </div>
             </a>
             <a href="https://github.com/jmcentire/agent-safe" target="_blank" rel="noopener noreferrer" class="block p-5 rounded-lg border bg-card hover:bg-card-hover transition-all duration-200 group border-signet/20 hover:shadow-lg hover:shadow-black/20 hover:-translate-y-0.5">
@@ -640,10 +653,7 @@ import {
             <a href="https://signet.tools" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-signet transition-colors">signet.tools</a>
             <a href="https://kindex.tools" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-kindex transition-colors">kindex.tools</a>
             <a href="https://centaur.tools" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">centaur.tools</a>
-            <a href="https://herald.tools" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">herald.tools</a>
-            <a href="https://simulacrum.tools" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">simulacrum.tools</a>
-            <a href="https://reeve.tools" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">reeve.tools</a>
-            <a href="https://pact.tools" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">pact.tools</a>
+            <a href="https://labs.wander.com" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">labs.wander.com</a>
             <a href="https://www.wander.com" target="_blank" rel="noopener noreferrer" class="block text-sm text-muted hover:text-foreground transition-colors">wander.com</a>
           </div>
         </div>

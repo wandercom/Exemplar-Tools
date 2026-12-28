@@ -1,0 +1,13 @@
+---
+import ProjectLayout from "../../layouts/ProjectLayout.astro";
+import { path } from "../../data/siteNav";
+---
+<ProjectLayout title="Privacy: Pact" description="How Pact handles your data." project="pact" source={{ href: "https://github.com/wandercom/pact", label: "GitHub" }} privacy="/pact/privacy/" credit="MIT License. Maintained by Wander">
+  <Fragment slot="links"><a href={path("/pact/")}>Pact</a><a href={path("/pact/docs/")}>Docs</a></Fragment>
+  <section class="px-band"><div class="ex-wrap px-prose">
+    <h1>Privacy</h1>
+    <p>Pact is an open-source local-first engineering tool. The package does not phone home, collect telemetry, or require an account for its core workflow.</p>
+    <p>When Pact uses an LLM provider, it does so with the provider credentials and model configuration chosen by the operator. Prompts, contracts, tests, and project artifacts remain in the operator's project directory unless the operator explicitly sends them elsewhere.</p>
+    <p>These pages do not use analytics, tracking pixels, or third-party advertising. Pact's site used to live at pact.tools, and this page replaces its privacy page.</p>
+  </div></section>
+</ProjectLayout>
