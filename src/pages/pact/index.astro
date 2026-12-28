@@ -29,8 +29,8 @@ import { path } from "../../data/siteNav";
           <table class="px-table">
             <thead><tr><th scope="col">Approach</th><th scope="col" class="n">Passed</th><th scope="col" class="n">Cost</th></tr></thead>
             <tbody>
-              <tr><th scope="row">Claude Code, one attempt</th><td class="n">167 (79%)</td><td class="n">$0.60</td></tr>
-              <tr><th scope="row">Claude Code, five attempts</th><td class="n">196 (92%)</td><td class="n">$1.26</td></tr>
+              <tr><th scope="row">Claude alone, one attempt</th><td class="n">167 (79%)</td><td class="n">$0.60</td></tr>
+              <tr><th scope="row">Claude alone, five attempts</th><td class="n">196 (92%)</td><td class="n">$1.26</td></tr>
               <tr class="is-win"><th scope="row">Pact</th><td class="n">212 (100%)</td><td class="n">about $13</td></tr>
             </tbody>
           </table>
@@ -44,7 +44,7 @@ import { path } from "../../data/siteNav";
     <div class="ex-wrap px-split">
       <h2>Trying again didn’t solve the hard one. Planning did.</h2>
       <div>
-        <p class="is-lead">Trailing Digits, from the 2020 finals, has an obvious solution that is too slow. Claude Code stuck with it and passed 31 of 47 cases, even after five attempts with full test feedback.</p>
+        <p class="is-lead">Trailing Digits, from the 2020 finals, has an obvious solution that is too slow. Claude stuck with it and passed 31 of 47 cases, even after five attempts. After each one it saw its score and up to five failing cases.</p>
         <p>Pact’s interview and planning steps made the model do the maths first. It found the fast approach and passed all 47 on its first implementation.</p>
         <p>That care costs more. If one agent can safely do the job in one pass, use one agent. Use Pact when a mistake at a boundary would be expensive.</p>
       </div>

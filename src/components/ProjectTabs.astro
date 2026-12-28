@@ -2,10 +2,12 @@
 import { PROJECTS, path } from "../data/siteNav";
 interface Props { current?: string }
 const { current = "exemplar" } = Astro.props;
+const here = Astro.url.pathname.replace(/\/?$/, "/");
+const mark = (id: string, to: string) => (current !== id ? undefined : here === path(to) ? "page" : "location");
 ---
 <nav class="editorial px-tabs" aria-label="Projects on this site">
   <div class="ex-wrap">
-    <a href={path("/")} aria-current={current === "exemplar" ? "page" : undefined}>Exemplar</a>
-    {PROJECTS.map((p) => <a href={path(p.to)} aria-current={current === p.id ? "page" : undefined}>{p.name}</a>)}
+    <a href={path("/")} aria-current={mark("exemplar", "/")}>Exemplar</a>
+    {PROJECTS.map((p) => <a href={path(p.to)} aria-current={mark(p.id, p.to)}>{p.name}</a>)}
   </div>
 </nav>

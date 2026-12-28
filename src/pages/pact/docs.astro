@@ -46,8 +46,9 @@ pact production init my-project
 pact production fingerprint my-project
 pact production validate my-project
 
-<span class="c"># Review the result and the claim that it's done</span>
-pact review . --claim "All contract tests pass."
+<span class="c"># Question the claim that it's done. Install Advocate as well,</span>
+<span class="c"># then drop --sim-only, to review the code too.</span>
+pact review my-project --claim "All contract tests pass." --sim-only
 
 <span class="c"># Or build one component</span>
 pact components my-project

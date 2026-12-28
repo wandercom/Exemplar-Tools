@@ -134,6 +134,7 @@ const asks = [
           <label>Cost per engineer, per year ($)<input id="cost" type="number" min="0" step="5000" value="260000" inputmode="numeric" /></label>
           <label>Models, evals and safety, per month ($)<input id="infra" type="number" min="0" step="1000" value="18000" inputmode="numeric" /></label>
         </div>
+        <p class="px-note" id="bill-error" role="alert" hidden>Check the outlined numbers. Engineers go up to 500 and months up to 120, and none can be negative or empty.</p>
         <dl class="px-sum" aria-live="polite">
           <div><dd id="burn">$1.33M</dd><dt>to reach a first release</dt></div>
           <div><dd id="rate">$1.78M</dd><dt>every year after that</dt></div>
@@ -147,7 +148,7 @@ const asks = [
       <h2>You still learn. You just stop reading transcripts.</h2>
       <div>
         <p>You already see every request that reaches you: which tool was called, which schema refused it, which policy was cited, and whether the task finished. When one attempt in three fails on the same missing parameter, your schema has a defect, and you found it without reading anyone’s conversation.</p>
-        <p>Add those counts up under a privacy budget. Done naively, the noise swamps the signal as the rounds go by. Released through a binary tree of running totals, it stays bounded. In our model, spotting a 15% rise in errors takes about 96 interactions a round on one kind of task.</p>
+        <p>Add those counts up under a privacy budget. Done naively, the noise swamps the signal as the rounds go by. Released through a binary tree of running totals, it stays bounded. In our model, spotting an error that starts hitting 15 more of every 100 interactions takes about 94 of them a round, on one kind of task.</p>
         <p><a href={path("/byoa/math/")}>The model, its assumptions and the volume table</a></p>
       </div>
     </div>
@@ -174,11 +175,22 @@ const asks = [
   </section>
   <script>
     const el = (id: string) => document.getElementById(id) as HTMLInputElement;
-    const val = (id: string) => { const v = parseFloat(el(id).value); return Number.isFinite(v) && v > 0 ? v : 0; };
     const money = (n: number) =>
       n >= 1e9 ? `$${(n / 1e9).toFixed(2)}B` : n >= 1e6 ? `$${(n / 1e6).toFixed(2)}M` : n >= 1e3 ? `$${Math.round(n / 1e3)}K` : `$${Math.round(n)}`;
     const update = () => {
-      const [e, m, c, f] = ["eng", "mos", "cost", "infra"].map(val);
+      const inputs = ["eng", "mos", "cost", "infra"].map(el);
+      const bad = inputs.filter((i) => {
+        const v = i.valueAsNumber;
+        const wrong = !Number.isFinite(v) || v < Number(i.min) || (i.max !== "" && v > Number(i.max));
+        i.setAttribute("aria-invalid", String(wrong));
+        return wrong;
+      });
+      el("bill-error").hidden = bad.length === 0;
+      if (bad.length) {
+        el("burn").textContent = el("rate").textContent = "–";
+        return;
+      }
+      const [e, m, c, f] = inputs.map((i) => i.valueAsNumber);
       el("burn").textContent = money(e * (c / 12) * m + f * m);
       el("rate").textContent = money(e * c + f * 12);
     };

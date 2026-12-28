@@ -57,6 +57,7 @@
 .px-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem 1rem; margin: 0 0 1.25rem; }
 .px-form label { display: grid; gap: .3rem; font-size: .88rem; color: var(--muted-ink); align-content: end; }
 .px-form input { min-height: 44px; padding: 0 .7rem; border: 1px solid #5b7690; border-radius: 6px; background: #0d1724; color: var(--ink); font: 500 1rem var(--font-display); font-variant-numeric: tabular-nums; width: 100%; }
+.px-form input[aria-invalid="true"] { border-color: #ff9b9b; box-shadow: 0 0 0 1px #ff9b9b; }
 .px-form input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .px-sum { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; border-top: 1px solid var(--rule); padding-top: 1.1rem; margin: 0; }
 .px-sum dt { font-size: .88rem; color: var(--muted-ink); }

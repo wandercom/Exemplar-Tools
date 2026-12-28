@@ -35,7 +35,7 @@ const { title, description, project, source, privacy = "/privacy/", credit = "Ma
   <footer class="editorial px-foot">
     <div class="ex-wrap">
       <a href={path("/")}>exemplar.tools</a>
-      <a href={path(privacy)}>Privacy</a>
+      <a href={privacy.startsWith("https://") ? privacy : path(privacy)}>Privacy</a>
       <span>{credit}</span>
     </div>
   </footer>

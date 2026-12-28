@@ -27,7 +27,7 @@ Production evidence can reveal where a reviewed contract or regression test need
 
 ### Project pages
 
-This site also holds the pages for Pact (`/pact/`), BYOA (`/byoa/`), Simulacrum (`/simulacrum/`), Reeve (`/reeve/`) and Ascend (`/ascend/`). They share `ProjectLayout.astro`, `ProjectTabs.astro` and `src/styles/project.css`; the list of projects and sister sites is in `src/data/siteNav.ts`. The old addresses (pact.tools, byoa.tools and reeve.tools) redirect here, and simulacrum.tools keeps the signed-in app.
+This site also holds the pages for Pact (`/pact/`), BYOA (`/byoa/`), Simulacrum (`/simulacrum/`), Reeve (`/reeve/`) and Ascend (`/ascend/`). They share `ProjectLayout.astro`, `ProjectTabs.astro` and `src/styles/project.css`; the list of projects and sister sites is in `src/data/siteNav.ts`. The old addresses (pact.tools, byoa.tools and reeve.tools) will redirect here once these pages are live, and simulacrum.tools keeps the signed-in app.
 
 ## Roadmap: Contract-guided evolution
 

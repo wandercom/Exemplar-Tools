@@ -2,11 +2,11 @@
 import ProjectLayout from "../../layouts/ProjectLayout.astro";
 import { path } from "../../data/siteNav";
 const rows = [
-  ["8,192", "1.0", "24", "15%", "96"],
-  ["8,192", "1.0", "4", "15%", "563"],
-  ["8,192", "0.5", "24", "15%", "191"],
-  ["32,768", "1.0", "24", "15%", "118"],
-  ["1,024", "1.0", "10", "20%", "114"],
+  ["8,192", "1.0", "24", "15 points", "94"],
+  ["8,192", "1.0", "4", "15 points", "563"],
+  ["8,192", "0.5", "24", "15 points", "188"],
+  ["32,768", "1.0", "24", "15 points", "117"],
+  ["1,024", "1.0", "10", "20 points", "114"],
 ];
 ---
 <ProjectLayout
@@ -28,7 +28,7 @@ const rows = [
       <ul class="px-list is-stacked" style="margin-top:0">
         <li><strong>The method</strong><p>Release the counts through a binary tree of running totals (<a href="https://eprint.iacr.org/2010/076">Chan, Shi and Song, 2011</a>). The variance of the noise is then bounded by O(log³ T) over T rounds, instead of growing with every release.</p></li>
         <li><strong>The threshold</strong><p>Act only when an error count clears the noise by 3.6 standard deviations. That keeps false alarms rare across about 160 counters.</p></li>
-        <li><strong>The result</strong><p>A 15% rise in one error needs about 96 interactions a round, over 24 rounds. If a round is an hour, a busy task gets there in a day. A rare one takes weeks.</p></li>
+        <li><strong>The result</strong><p>If one error starts hitting 15 more of every 100 interactions, it takes about 94 interactions a round, over 24 rounds, to see it. If a round is an hour, a busy task gets there in a day. A rare one takes weeks.</p></li>
       </ul>
     </div>
   </section>
@@ -37,7 +37,7 @@ const rows = [
     <div class="ex-wrap px-split">
       <div>
         <h2>Volume you need</h2>
-        <p>Interactions per round, for one kind of task, to detect the rise. Each interaction changes one count by at most one.</p>
+        <p>Interactions per round, for one kind of task, to detect the rise. The rise is in percentage points: 15 points could be an error going from 5% to 20% of interactions. Each interaction changes one count by at most one.</p>
         <p>These come from a formula, not from live traffic. You can check them with <a href="https://github.com/jmcentire/BYOA/blob/master/dp_model.py">the script</a> by setting its confidence to 3.6.</p>
       </div>
       <div class="px-scroll">
