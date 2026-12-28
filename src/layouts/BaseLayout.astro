@@ -4,11 +4,14 @@ import { SITE_STATS } from "../data/siteStats";
 interface Props {
   title?: string;
   description?: string;
+  /** Set to false on pages about another project, so the Exemplar JSON-LD stays off them. */
+  describesExemplar?: boolean;
 }
 
 const {
   title = "Exemplar — Fix the failure. Keep the lesson.",
   description = `${SITE_STATS.properTools} tools for tracing production failures, defining reviewed contracts, and verifying behavior.`,
+  describesExemplar = true,
 } = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -42,7 +45,7 @@ const ogImage = new URL(`${import.meta.env.BASE_URL.replace(/\/$/, "")}/og-image
     <meta name="twitter:image" content={ogImage} />
 
     <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json" set:html={JSON.stringify({
+    {describesExemplar && <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "Exemplar",
@@ -55,7 +58,7 @@ const ogImage = new URL(`${import.meta.env.BASE_URL.replace(/\/$/, "")}/og-image
       },
       "license": "https://opensource.org/licenses/MIT",
       "applicationCategory": "DeveloperApplication"
-    })} />
+    })} />}
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

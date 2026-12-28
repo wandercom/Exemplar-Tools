@@ -1,0 +1,19 @@
+---
+import ProjectLayout from "../../layouts/ProjectLayout.astro";
+import { path } from "../../data/siteNav";
+---
+<ProjectLayout title="Privacy: Reeve" description="How the Reeve project handles your data." project="reeve" source={{ href: "https://github.com/wandercom/reeve", label: "GitHub" }} privacy="/reeve/privacy/" credit="A technical project, not a service you can buy">
+  <Fragment slot="links"><a href={path("/reeve/")}>Reeve</a></Fragment>
+  <section class="px-band"><div class="ex-wrap px-prose">
+    <h1>Privacy</h1>
+    <p>These pages describe the Reeve project. They used to live at reeve.tools.</p>
+    <h2>These pages</h2>
+    <p>They don't use marketing cookies, advertising pixels or third-party analytics, and they don't collect sign-ups. Our hosting provider may keep routine request logs for security, availability and abuse investigation.</p>
+    <h2>Demo chat</h2>
+    <p>If you used the demo chat, it kept a per-tab session identifier in your browser's session storage and sent it to app.reeve.tools with each demo message. It is not a cookie, is not shared with advertisers, and is used to keep a short demo going and to limit abuse.</p>
+    <h2>Closed beta requests</h2>
+    <p>If you registered interest, we received the business contact details and notes you submitted. We use them to evaluate fit for the closed beta and to reply. We do not sell them or add them to a third-party marketing list.</p>
+    <h2>Contact</h2>
+    <p>For privacy questions or deletion requests, email <a href="mailto:hello@reeve.tools">hello@reeve.tools</a>.</p>
+  </div></section>
+</ProjectLayout>

@@ -63,7 +63,7 @@ MIT
   Ed25519 identity, XACML-derived policy engine. Four protocols (SCP, VAP, SNP,
   SVP). Rust, 473 tests.
 - **signet-eval** — Deterministic policy enforcement for AI agent tool calls.
-  Rust, 88 tests.
+  Rust, 158 tests.
 - **Agent-Safe** — SPL authorization language. Six SDK implementations,
   sub-microsecond evaluation.
 
@@ -153,12 +153,22 @@ A machine-readable capability descriptor is available at
 - Built to `dist/`, served by nginx in a container on Fly.io
 - Region: `dfw`
 
+### Projects on this site
+
+- [Pact](https://exemplar.tools/pact/): contracts and tests before code. [Docs](https://exemplar.tools/pact/docs/)
+- [BYOA](https://exemplar.tools/byoa/): serve your customer's agent instead of building your own. [The math](https://exemplar.tools/byoa/math/)
+- [Simulacrum](https://exemplar.tools/simulacrum/): pressure-test a decision before you make it.
+- [Reeve](https://exemplar.tools/reeve/): a technical project about running a small service business through conversation. Not a service you can buy.
+- [Ascend](https://exemplar.tools/ascend/): a leadership and management toolkit for engineering managers.
+
 ### Links
 
 - Website: https://exemplar.tools
 - GitHub: https://github.com/wandercom
 - Signet: https://signet.tools
 - Kindex: https://kindex.tools
+- Centaur: https://centaur.tools
+- Wander Labs: https://labs.wander.com
 - Research: https://perardua.dev
 - Maintainer: Wander (https://github.com/wandercom)
 - License: MIT
