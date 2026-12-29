@@ -96,8 +96,8 @@ MIT
 - **Witness** — Human-in-the-loop coordination primitive with approval,
   rationale, and audit.
 - **Vigil** — Sub-threshold anomaly detection across event streams and traces.
-- **Exemplar** — Governed code review service demonstrating the entire stack.
-  Python, 1,950 tests.
+- **Exemplar** — Offline command-line review of a local diff.
+  Reports findings, and what it did not check. Python.
 
 **Audit & Quality**
 - **Webprobe** — Site state-graph auditor with browser metrics, security checks,
