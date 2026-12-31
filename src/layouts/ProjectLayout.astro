@@ -2,7 +2,7 @@
 import BaseLayout from "./BaseLayout.astro";
 import ProjectTabs from "../components/ProjectTabs.astro";
 import SisterSites from "../components/SisterSites.astro";
-import { path } from "../data/siteNav";
+import { CENTAUR, path } from "../data/siteNav";
 import "../styles/global.css";
 import "../styles/exemplar-tokens.css";
 import "../styles/workbench-tokens.css";
@@ -24,7 +24,10 @@ const { title, description, project, source, privacy = "/privacy/", credit = "Ma
     <nav class="ex-wrap ex-nav" aria-label="Main navigation">
       <a href={path("/")} class="ex-brand"><span aria-hidden="true">✳</span> Exemplar</a>
       <div class="ex-nav-links"><slot name="links" /></div>
-      {source && <a class="ex-source" href={source.href}>{source.label} ↗</a>}
+      <div class="ex-out">
+        <a href={CENTAUR}>Centaur ↗</a>
+        {source && <a class="ex-source" href={source.href}>{source.label} ↗</a>}
+      </div>
     </nav>
   </header>
   <ProjectTabs current={project} />
