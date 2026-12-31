@@ -8,7 +8,8 @@ import "../styles/project.css";
 import Pipeline from "../components/Pipeline.tsx";
 import TheLoop from "../components/TheLoop.tsx";
 import ProjectTabs from "../components/ProjectTabs.astro";
-import { PROJECTS, path } from "../data/siteNav";
+import SisterSites from "../components/SisterSites.astro";
+import { CENTAUR, PROJECTS, path } from "../data/siteNav";
 import { PROFESSIONAL_BOOKS, RESEARCH_FOUNDATION, SITE_STATS } from "../data/siteStats";
 import {
   Shield, Brain, Eye, Lock, FileCheck,
@@ -27,7 +28,10 @@ import {
       <div class="ex-nav-links">
         <a href="#example">Example</a><a href="#projects">Tools</a><a href="#evolution">Roadmap</a>
       </div>
-      <a class="ex-source" href="https://github.com/wandercom/exemplar-stack">GitHub ↗</a>
+      <div class="ex-out">
+        <a href={CENTAUR}>Centaur ↗</a>
+        <a class="ex-source" href="https://github.com/wandercom/exemplar-stack">GitHub ↗</a>
+      </div>
     </nav>
   </header>
   <ProjectTabs />
@@ -68,7 +72,7 @@ import {
       <div class="ex-tools">
         <a href="https://github.com/wandercom/sentinel"><span>01 / TRACE</span><strong>Sentinel ↗</strong><p>Connect the failure you observed to the change worth investigating.</p></a>
         <a href={path("/pact/")}><span>02 / SPECIFY</span><strong>Pact</strong><p>Write down what has to remain true in a contract you can check.</p></a>
-        <a href="https://labs.wander.com/tech/chiron"><span>03 / VERIFY</span><strong>Chiron ↗</strong><p>Build and test separately. Get a candidate with evidence and gaps.</p></a>
+        <a href={`${CENTAUR}chiron/`}><span>03 / VERIFY</span><strong>Chiron ↗</strong><p>Build and test separately. Get a candidate with evidence and gaps.</p></a>
         <a href="https://kindex.tools"><span>04 / REMEMBER</span><strong>Kindex ↗</strong><p>Keep the decision and the reason available to the next engineer or agent.</p></a>
       </div>
     </div>
@@ -640,6 +644,8 @@ import {
   </section>
 
   </main>
+
+  <SisterSites />
 
   <!-- ─── Footer (Static) ─── -->
   <footer class="border-t border-border py-16">

@@ -3,6 +3,9 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 /** Prefix an internal path with the build's base path (GitHub Pages uses one). */
 export const path = (to: string) => `${base}${to}`;
 
+/** The hub every tool belongs to. */
+export const CENTAUR = "https://centaur.tools/";
+
 export const PROJECTS = [
   { id: "pact", name: "Pact", to: "/pact/", line: "Contracts and tests before code." },
   { id: "byoa", name: "BYOA", to: "/byoa/", line: "Serve your customer's agent. Skip building your own." },
@@ -12,8 +15,8 @@ export const PROJECTS = [
 ] as const;
 
 export const SISTER_SITES = [
+  { name: "Centaur", host: "centaur.tools", href: CENTAUR, line: "How people and agents build software together" },
   { name: "Kindex", host: "kindex.tools", href: "https://kindex.tools/", line: "Memory for you, your code and your company" },
   { name: "Signet", host: "signet.tools", href: "https://signet.tools/", line: "Identity, permission and proof for agents" },
-  { name: "Centaur", host: "centaur.tools", href: "https://centaur.tools/", line: "How people and agents build software together" },
   { name: "Wander Labs", host: "labs.wander.com", href: "https://labs.wander.com/", line: "The research and engineering behind all of it" },
 ] as const;
