@@ -1,45 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
-  <defs>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff06" stroke-width="0.5"/>
-    </pattern>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#83e4c3" stop-opacity="0.15"/>
-      <stop offset="100%" stop-color="#77baff" stop-opacity="0.08"/>
-    </linearGradient>
-    <linearGradient id="line-grad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#83e4c300"/>
-      <stop offset="20%" stop-color="#83e4c340"/>
-      <stop offset="80%" stop-color="#77baff40"/>
-      <stop offset="100%" stop-color="#77baff00"/>
-    </linearGradient>
-  </defs>
-
-  <!-- Background -->
-  <rect width="1200" height="630" fill="#0c1420"/>
-  <rect width="1200" height="630" fill="url(#grid)"/>
-  <rect width="1200" height="630" fill="url(#accent)"/>
-
-  <!-- Decorative lines -->
-  <line x1="100" y1="200" x2="1100" y2="200" stroke="url(#line-grad)" stroke-width="0.5"/>
-  <line x1="100" y1="460" x2="1100" y2="460" stroke="url(#line-grad)" stroke-width="0.5"/>
-
-  <!-- Title -->
-  <text x="600" y="290" text-anchor="middle" font-family="'Instrument Sans', 'Inter', system-ui, sans-serif" font-size="80" font-weight="700" fill="#f0f0f5" letter-spacing="-2">exemplar</text>
-
-  <!-- Subtitle -->
-  <text x="600" y="345" text-anchor="middle" font-family="'Instrument Sans', 'Inter', system-ui, sans-serif" font-size="24" font-weight="400" fill="#aebdcb" letter-spacing="1">Fix the failure. Keep the lesson.</text>
-
-  <!-- Stats -->
-  <text x="600" y="430" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', monospace" font-size="18" font-weight="400" fill="#8b9eaf" letter-spacing="3">23 proper tools  ·  15,000+ tests  ·  26 papers</text>
-
-  <!-- Corner accents -->
-  <rect x="60" y="60" width="24" height="2" fill="#83e4c350" rx="1"/>
-  <rect x="60" y="60" width="2" height="24" fill="#83e4c350" rx="1"/>
-  <rect x="1116" y="60" width="24" height="2" fill="#77baff50" rx="1"/>
-  <rect x="1138" y="60" width="2" height="24" fill="#77baff50" rx="1"/>
-  <rect x="60" y="568" width="24" height="2" fill="#83e4c350" rx="1"/>
-  <rect x="60" y="546" width="2" height="24" fill="#83e4c350" rx="1"/>
-  <rect x="1116" y="568" width="24" height="2" fill="#77baff50" rx="1"/>
-  <rect x="1138" y="546" width="2" height="24" fill="#77baff50" rx="1"/>
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <g fill="#000000" transform="translate(100 96) scale(1.5)"><rect x="21" y="3" width="6" height="19" rx="3" transform="rotate(0 24 24)"/><rect x="21" y="3" width="6" height="19" rx="3" transform="rotate(45 24 24)"/><rect x="21" y="3" width="6" height="19" rx="3" transform="rotate(90 24 24)"/><rect x="21" y="3" width="6" height="19" rx="3" transform="rotate(135 24 24)"/><rect x="21" y="3" width="6" height="19" rx="3" transform="rotate(180 24 24)"/><rect x="21" y="3" width="6" height="19" rx="3" transform="rotate(225 24 24)"/><rect x="21" y="3" width="6" height="19" rx="3" transform="rotate(270 24 24)"/><rect x="21" y="3" width="6" height="19" rx="3" transform="rotate(315 24 24)"/></g>
+  <text x="100" y="330" font-family="'Instrument Sans', system-ui, sans-serif" font-size="88" font-weight="550" fill="#202020" letter-spacing="-2">Exemplar</text>
+  <text x="100" y="396" font-family="'Instrument Sans', system-ui, sans-serif" font-size="34" font-weight="450" fill="#323232">Fix the failure. Keep the lesson.</text>
+  <rect x="100" y="478" width="1000" height="1" fill="#eaeaea"/>
+  <text x="100" y="530" font-family="'Instrument Sans', system-ui, sans-serif" font-size="22" font-weight="450" fill="#323232">23 proper tools · 15,000+ tests · 26 papers</text>
 </svg>

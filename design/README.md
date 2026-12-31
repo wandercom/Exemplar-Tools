@@ -1,11 +1,13 @@
-# Exemplar editorial design language
+# Exemplar design
 
-The portable Hylonome package is in `exemplar-editorial/`. The homepage
-consumes the generic export in `src/styles/exemplar-tokens.css`. To change a
-shared color or token, update the package through Hylonome, validate, export
-again, and rebuild. Do not patch the generated CSS.
+Exemplar shares one look with the other .tools sites, set by labs.wander.com.
+Hylonome learned that look as its `wander-labs-editorial` language. Its export is
+`src/styles/labs-tokens.css`; do not edit it by hand. To change a shared color,
+type size or space, change the language in Hylonome, export again and rebuild.
 
-The checkout example uses Astro markup and native radio inputs on top of those
-tokens. Layout and behavior specific to this page live in `editorial.css`.
-The Hylonome sample pages are not the Exemplar site; validate the built Astro
-page separately.
+`src/styles/family.css`, `src/components/FamilyBar.astro` and the font in
+`public/fonts/` are the same files in every .tools site. Layout and behavior
+specific to this site live in `editorial.css` and `project.css`.
+
+`exemplar-editorial/` is the earlier Hylonome package for this site. It is kept as
+a record and no longer feeds any page.
