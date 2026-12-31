@@ -1,0 +1,14 @@
+---
+interface Props { current: 'Centaur' | 'Kindex' | 'Signet' | 'Exemplar'; class?: string }
+const {current, class: extra} = Astro.props;
+const sites = [
+  {name: 'Centaur', href: 'https://centaur.tools/'},
+  {name: 'Kindex', href: 'https://kindex.tools/'},
+  {name: 'Signet', href: 'https://signet.tools/'},
+  {name: 'Exemplar', href: 'https://exemplar.tools/'},
+  {name: 'Wander Labs', href: 'https://labs.wander.com/'},
+];
+---
+<nav class:list={['family', extra]} aria-label="Sister sites">
+  {sites.map(site => <a href={site.href} aria-current={site.name === current ? 'true' : undefined}>{site.name}</a>)}
+</nav>

@@ -1,0 +1,17 @@
+/* The look every .tools site shares. labs.wander.com sets the standard; Hylonome learned it
+   as the "wander-labs-editorial" language and exported labs-tokens.css, which is not edited
+   by hand. This file is the same in every site's repository. */
+@import "./labs-tokens.css";
+@font-face{font-family:"Instrument Sans";src:url("/fonts/instrument-sans.woff2") format("woff2");font-style:normal;font-weight:400 700;font-display:swap}
+:root{
+  --f-paper:var(--kd-labs-paper);--f-panel:var(--kd-labs-panel);--f-rule:var(--kd-labs-rule);
+  --f-ink:var(--kd-labs-ink);--f-quiet:var(--kd-labs-quiet);--f-night:var(--kd-labs-nightPanel);--f-chalk:var(--kd-labs-chalk);
+  --f-black:var(--kd-labs-night);--f-sans:var(--kd-fontFamily-sans);--f-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --f-normal:var(--kd-fontWeight-normal);--f-medium:var(--kd-fontWeight-medium);
+  --f-gutter:var(--kd-labs-gutter);--f-column:var(--kd-labs-column);--f-measure:70rem;--f-radius:12px;
+}
+.family{display:flex;flex-wrap:wrap;gap:0 20px;font:var(--f-normal) var(--kd-fontSize-body)/1.25rem var(--f-sans);letter-spacing:0}
+.family a{display:inline-flex;align-items:center;min-height:44px;color:var(--f-quiet);text-decoration:none}
+.family a:hover{text-decoration:underline;text-underline-offset:4px}
+.family a[aria-current]{color:var(--f-ink);font-weight:var(--f-medium)}
+@media(max-width:400px){.family{gap:0 14px}}
