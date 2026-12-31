@@ -10,6 +10,7 @@
   --f-normal:var(--kd-fontWeight-normal);--f-medium:var(--kd-fontWeight-medium);
   --f-gutter:var(--kd-labs-gutter);--f-column:var(--kd-labs-column);--f-measure:70rem;--f-radius:12px;
 }
+body{font-weight:var(--f-normal)}
 .family{display:flex;flex-wrap:wrap;gap:0 20px;font:var(--f-normal) var(--kd-fontSize-body)/1.25rem var(--f-sans);letter-spacing:0}
 .family a{display:inline-flex;align-items:center;min-height:44px;color:var(--f-quiet);text-decoration:none}
 .family a:hover{text-decoration:underline;text-underline-offset:4px}

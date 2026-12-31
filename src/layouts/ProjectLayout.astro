@@ -30,7 +30,7 @@ const { title, description, project, source, privacy = "/privacy/", credit = "Ma
     </nav>
   </header>
   <ProjectTabs current={project} />
-  <main id="main" class="editorial px">
+  <main id="main" tabindex="-1" class="editorial px">
     <slot />
   </main>
   <SisterSites />

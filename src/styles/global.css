@@ -1,32 +1,32 @@
 @import "tailwindcss";
 @import "./family.css";
 
-@theme {
-  --color-background: #ffffff;
-  --color-surface: #f7f7f7;
-  --color-card: #ffffff;
-  --color-card-hover: #f7f7f7;
-  --color-border: #eaeaea;
-  --color-border-bright: #4a4a4a;
-  --color-foreground: #202020;
-  --color-muted: #323232;
-  --color-dim: #4a4a4a;
-  --color-signet: #202020;
-  --color-signet-dim: #f7f7f7;
-  --color-kindex: #202020;
-  --color-kindex-dim: #f7f7f7;
-  --color-governance: #202020;
-  --color-governance-dim: #f7f7f7;
-  --color-audit: #202020;
-  --color-audit-dim: #f7f7f7;
-  --color-optimize: #202020;
-  --color-optimize-dim: #f7f7f7;
+@theme inline {
+  --color-background: var(--f-paper);
+  --color-surface: var(--f-panel);
+  --color-card: var(--f-paper);
+  --color-card-hover: var(--f-panel);
+  --color-border: var(--f-rule);
+  --color-border-bright: var(--kd-labs-nightRule);
+  --color-foreground: var(--f-ink);
+  --color-muted: var(--f-quiet);
+  --color-dim: var(--kd-labs-nightRule);
+  --color-signet: var(--f-ink);
+  --color-signet-dim: var(--f-panel);
+  --color-kindex: var(--f-ink);
+  --color-kindex-dim: var(--f-panel);
+  --color-governance: var(--f-ink);
+  --color-governance-dim: var(--f-panel);
+  --color-audit: var(--f-ink);
+  --color-audit-dim: var(--f-panel);
+  --color-optimize: var(--f-ink);
+  --color-optimize-dim: var(--f-panel);
   --color-danger: #b3261e;
-  --font-display: "Instrument Sans", system-ui, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-code: ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-weight-normal: 450;
-  --font-weight-medium: 550;
+  --font-display: var(--f-sans);
+  --font-mono: var(--f-mono);
+  --font-code: var(--f-mono);
+  --font-weight-normal: var(--f-normal);
+  --font-weight-medium: var(--f-medium);
 }
 
 html {
@@ -39,7 +39,6 @@ body {
   background: var(--color-background);
   color: var(--color-foreground);
   -webkit-font-smoothing: antialiased;
-  font-weight: 450;
   line-height: 1.5;
 }
 
@@ -52,4 +51,4 @@ body {
 }
 
 
-:where(a, button):focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+:where(a, button):focus-visible { outline: 2px solid var(--f-ink); outline-offset: 3px; }

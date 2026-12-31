@@ -21,6 +21,7 @@ import {
 ---
 
 <BaseLayout title="Exemplar — Fix the failure. Keep the lesson." description="Engineering tools that turn production failures into reviewed contracts and independent tests.">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed! focus:top-2 focus:left-2 focus:z-50 focus:bg-background focus:px-4! focus:py-3! focus:text-foreground">Skip to content</a>
   <header class="editorial header">
     <div class="ex-wrap ex-family"><FamilyBar current="Exemplar" /></div>
     <nav class="ex-wrap ex-nav" aria-label="Main navigation">
@@ -35,7 +36,7 @@ import {
   </header>
   <ProjectTabs />
 
-  <main>
+  <main id="main" tabindex="-1">
   <section class="editorial ex-hero" aria-labelledby="hero-title">
     <div class="ex-wrap ex-hero-grid">
       <div>
